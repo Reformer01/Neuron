@@ -1,3 +1,4 @@
+
 import type {Config} from 'tailwindcss';
 
 export default {
@@ -48,6 +49,7 @@ export default {
           DEFAULT: 'hsl(var(--card))',
           foreground: 'hsl(var(--card-foreground))',
         },
+        surface: '#0B101B',
       },
       borderRadius: {
         lg: 'var(--radius)',
@@ -83,6 +85,11 @@ export default {
         beam: {
           '0%': { transform: 'translateY(-100%)' },
           '100%': { transform: 'translateY(100%)' },
+        },
+        'pulse-docs': {
+          '0%': { 'box-shadow': '0 0 0 0 rgba(16, 185, 129, 0.7)' },
+          '70%': { 'box-shadow': '0 0 0 10px rgba(16, 185, 129, 0)' },
+          '100%': { 'box-shadow': '0 0 0 0 rgba(16, 185, 129, 0)' },
         }
       },
       animation: {
@@ -90,6 +97,7 @@ export default {
         'accordion-up': 'accordion-up 0.2s ease-out',
         'pulse-slow': 'pulse-slow 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
         'beam': 'beam 2s linear infinite',
+        'pulse-docs': 'pulse-docs 2s infinite',
       },
     },
   },
