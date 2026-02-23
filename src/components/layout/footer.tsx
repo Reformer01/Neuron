@@ -15,7 +15,7 @@ export function Footer() {
             </div>
             <p className="text-sm text-slate-500">
               San Francisco, CA
-              <br />© 2024 Neuron Inc.
+              <br />© {new Date().getFullYear()} Neuron Inc.
             </p>
           </div>
           <div className="flex flex-col gap-4">
