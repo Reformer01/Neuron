@@ -87,9 +87,7 @@ export function Hero() {
               style={{ animationDuration: "3s" }}
             >
               <div className="flex items-start gap-3">
-                <div className="bg-primary/20 p-1 rounded-md text-primary">
-                  <Bot size={16} />
-                </div>
+                <Bot className="w-5 h-5 text-primary flex-shrink-0" />
                 <div>
                   <div className="text-xs font-bold text-white mb-1">
                     NEURON_AGENT
