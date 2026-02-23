@@ -1,6 +1,7 @@
 
 import {
     Book,
+    BrainCircuit,
     CheckCircle,
     ChevronDown,
     ChevronRight,
@@ -35,9 +36,7 @@ export default function DocsPage() {
                 {/* Left Sidebar */}
                 <aside className="w-72 glass flex-col z-20 hidden md:flex">
                     <div className="p-6 flex items-center gap-3">
-                        <div className="w-8 h-8 bg-gradient-to-br from-primary to-cyan-400 rounded-lg flex items-center justify-center text-white font-bold">
-                            N
-                        </div>
+                        <BrainCircuit className="h-8 w-8 text-primary" />
                         <span className="text-xl font-bold tracking-tight text-white uppercase">Neuron</span>
                     </div>
                     <div className="px-4 mb-6">
