@@ -24,7 +24,7 @@ export function Header() {
           </a>
           <a
             className="text-sm font-medium text-slate-400 hover:text-white transition-colors"
-            href="#"
+            href="/pricing"
           >
             Pricing
           </a>
