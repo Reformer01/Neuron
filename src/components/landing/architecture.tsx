@@ -37,8 +37,8 @@ export function Architecture() {
             key={index}
             className="flex flex-col items-center relative z-10"
           >
-            <div className="w-24 h-24 rounded-2xl bg-card border flex items-center justify-center mb-6 shadow-lg group hover:border-primary/50 transition-colors">
-              <step.icon className="text-4xl text-slate-300 group-hover:text-primary transition-colors" />
+            <div className="w-24 h-24 flex items-center justify-center mb-6">
+              <step.icon className="text-6xl text-slate-300 hover:text-primary transition-colors" />
             </div>
             <h3 className="text-lg font-bold text-white mb-2">{step.title}</h3>
             <p className="text-sm text-slate-500">{step.description}</p>

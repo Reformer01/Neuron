@@ -24,9 +24,7 @@ export function TechnicalIntelligence() {
           <div className="absolute inset-0 bg-gradient-to-br from-primary/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
           <div className="relative z-10 h-full flex flex-col justify-between">
             <div>
-              <div className="w-10 h-10 rounded-full bg-border flex items-center justify-center mb-4 text-primary">
-                <Network />
-              </div>
+              <Network className="w-10 h-10 text-primary mb-4" />
               <h3 className="text-xl font-bold text-white mb-2">
                 Deep Context Awareness
               </h3>
@@ -85,9 +83,7 @@ export function TechnicalIntelligence() {
         <div className="glass-panel rounded-xl p-6 relative overflow-hidden group">
           <div className="absolute -right-10 -top-10 w-40 h-40 bg-primary/20 rounded-full blur-[50px]"></div>
           <div className="relative z-10 h-full flex flex-col">
-            <div className="w-10 h-10 rounded-full bg-border flex items-center justify-center mb-4 text-primary">
-              <Shield />
-            </div>
+            <Shield className="w-10 h-10 text-primary mb-4" />
             <h3 className="text-xl font-bold text-white mb-2">
               Proactive Defense
             </h3>
@@ -109,9 +105,7 @@ export function TechnicalIntelligence() {
         {/* Card 3: Instant Refactors */}
         <div className="glass-panel rounded-xl p-6 relative overflow-hidden group">
           <div className="relative z-10 h-full flex flex-col">
-            <div className="w-10 h-10 rounded-full bg-border flex items-center justify-center mb-4 text-primary">
-              <Wand2 />
-            </div>
+            <Wand2 className="w-10 h-10 text-primary mb-4" />
             <h3 className="text-xl font-bold text-white mb-2">
               Instant Refactors
             </h3>
@@ -125,7 +119,10 @@ export function TechnicalIntelligence() {
               </div>
               <div className="w-full h-2 bg-slate-800 rounded-full overflow-hidden">
                 <div
-                  className="h-full bg-primary w-[98%] shadow-[0_0_10px_hsl(var(--primary))]"
+                  className="h-full bg-primary w-[98%]"
+                  style={{
+                    boxShadow: "0 0 10px hsl(var(--primary))",
+                  }}
                 ></div>
               </div>
               <div className="mt-4 space-y-2">
