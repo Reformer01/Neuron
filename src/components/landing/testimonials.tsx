@@ -28,18 +28,18 @@ const testimonials = [
 
 export function Testimonials() {
   return (
-    <section className="py-24 px-4 w-full relative overflow-hidden bg-slate-50">
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[20vw] font-black text-slate-200 select-none pointer-events-none z-0 opacity-40">
+    <section className="py-24 px-4 w-full relative overflow-hidden bg-slate-50 dark:bg-background">
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[20vw] font-black text-slate-200 dark:text-white/5 select-none pointer-events-none z-0 opacity-40">
         REVIEWS
       </div>
       <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 relative z-10">
         {testimonials.map((testimonial, index) => (
-            <div key={index} className={`bg-white/80 backdrop-blur-md p-8 rounded-2xl border border-white shadow-xl ${testimonial.className}`}>
-                <div className="text-4xl font-black text-slate-900 mb-2">{testimonial.value}</div>
-                <div className="text-sm text-slate-500 font-mono mb-8 uppercase tracking-wider">
+            <div key={index} className={`bg-white/80 dark:bg-card/80 backdrop-blur-md p-8 rounded-2xl border border-white dark:border-slate-800 shadow-xl ${testimonial.className}`}>
+                <div className="text-4xl font-black text-slate-900 dark:text-white mb-2">{testimonial.value}</div>
+                <div className="text-sm text-slate-500 dark:text-slate-400 font-mono mb-8 uppercase tracking-wider">
                     {testimonial.metric}
                 </div>
-                <p className="text-lg text-slate-700 leading-relaxed italic">
+                <p className="text-lg text-slate-700 dark:text-slate-300 leading-relaxed italic">
                     &quot;{testimonial.quote}&quot;
                 </p>
                 <div className="mt-6 flex items-center gap-4">
@@ -52,8 +52,8 @@ export function Testimonials() {
                         data-ai-hint={testimonial.author.image.imageHint}
                     />
                     <div>
-                        <div className="text-slate-900 font-bold text-sm">{testimonial.author.name}</div>
-                        <div className="text-slate-500 text-xs">{testimonial.author.role}</div>
+                        <div className="text-slate-900 dark:text-white font-bold text-sm">{testimonial.author.name}</div>
+                        <div className="text-slate-500 dark:text-slate-400 text-xs">{testimonial.author.role}</div>
                     </div>
                 </div>
             </div>

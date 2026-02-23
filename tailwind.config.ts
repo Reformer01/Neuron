@@ -48,7 +48,7 @@ export default {
           DEFAULT: 'hsl(var(--card))',
           foreground: 'hsl(var(--card-foreground))',
         },
-        surface: '#0B101B',
+        surface: 'hsl(var(--surface))',
         'code-keyword': '#d73a49',
         'code-string': '#032f62',
         'code-function': '#6f42c1',
