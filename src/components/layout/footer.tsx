@@ -2,8 +2,8 @@ import { BrainCircuit, Github, Twitter } from "lucide-react";
 
 export function Footer() {
   return (
-    <footer className="relative w-full border-t bg-[#010204] pt-20 pb-10 px-4 overflow-hidden">
-      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 text-[15vw] font-black text-white opacity-[0.03] select-none pointer-events-none leading-none">
+    <footer className="relative w-full border-t border-slate-200 bg-white pt-20 pb-10 px-4 overflow-hidden">
+      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 text-[15vw] font-black text-slate-900 opacity-[0.02] select-none pointer-events-none leading-none">
         NEURON
       </div>
       <div className="max-w-7xl mx-auto relative z-10">
@@ -11,7 +11,7 @@ export function Footer() {
           <div className="col-span-2 md:col-span-1">
             <div className="flex items-center gap-2 mb-6">
               <BrainCircuit className="text-primary" />
-              <span className="font-bold text-lg text-white">Neuron</span>
+              <span className="font-bold text-lg text-slate-900">Neuron</span>
             </div>
             <p className="text-sm text-slate-500">
               San Francisco, CA
@@ -19,7 +19,7 @@ export function Footer() {
             </p>
           </div>
           <div className="flex flex-col gap-4">
-            <h4 className="text-white font-bold">Product</h4>
+            <h4 className="text-slate-900 font-bold">Product</h4>
             <a className="text-sm text-slate-500 hover:text-primary" href="#">
               Features
             </a>
@@ -34,7 +34,7 @@ export function Footer() {
             </a>
           </div>
           <div className="flex flex-col gap-4">
-            <h4 className="text-white font-bold">Resources</h4>
+            <h4 className="text-slate-900 font-bold">Resources</h4>
             <a className="text-sm text-slate-500 hover:text-primary" href="#">
               Documentation
             </a>
@@ -49,7 +49,7 @@ export function Footer() {
             </a>
           </div>
           <div className="flex flex-col gap-4">
-            <h4 className="text-white font-bold">Company</h4>
+            <h4 className="text-slate-900 font-bold">Company</h4>
             <a className="text-sm text-slate-500 hover:text-primary" href="#">
               About
             </a>
@@ -64,7 +64,7 @@ export function Footer() {
             </a>
           </div>
           <div className="flex flex-col gap-4">
-            <h4 className="text-white font-bold">Legal</h4>
+            <h4 className="text-slate-900 font-bold">Legal</h4>
             <a className="text-sm text-slate-500 hover:text-primary" href="#">
               Privacy
             </a>
@@ -76,17 +76,17 @@ export function Footer() {
             </a>
           </div>
         </div>
-        <div className="flex justify-between items-center border-t pt-8">
+        <div className="flex justify-between items-center border-t border-slate-200 pt-8">
           <div className="flex gap-4">
             <a
-              className="text-slate-500 hover:text-white transition-colors"
+              className="text-slate-400 hover:text-slate-900 transition-colors"
               href="#"
             >
               <span className="sr-only">Twitter</span>
               <Twitter className="h-5 w-5" />
             </a>
             <a
-              className="text-slate-500 hover:text-white transition-colors"
+              className="text-slate-400 hover:text-slate-900 transition-colors"
               href="#"
             >
               <span className="sr-only">GitHub</span>

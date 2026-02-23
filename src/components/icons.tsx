@@ -2,7 +2,6 @@ import type { SVGProps } from "react";
 
 const Vercel = (props: SVGProps<SVGSVGElement>) => (
   <svg
-    className="h-6 text-white"
     fill="currentColor"
     viewBox="0 0 1155 1000"
     xmlns="http://www.w3.org/2000/svg"
@@ -13,14 +12,13 @@ const Vercel = (props: SVGProps<SVGSVGElement>) => (
 );
 
 const Linear = (props: SVGProps<HTMLDivElement>) => (
-  <div className="flex items-center gap-2 text-white font-bold text-xl" {...props}>
+  <div className="flex items-center gap-2 font-bold text-xl" {...props}>
     <div className="w-5 h-5 rounded-full border-2 border-current"></div> Linear
   </div>
 );
 
 const GitHub = (props: SVGProps<SVGSVGElement>) => (
   <svg
-    className="h-7 text-white"
     viewBox="0 0 98 96"
     xmlns="http://www.w3.org/2000/svg"
     {...props}
@@ -36,7 +34,6 @@ const GitHub = (props: SVGProps<SVGSVGElement>) => (
 
 const Docker = (props: SVGProps<SVGSVGElement>) => (
   <svg
-    className="h-6 text-white"
     fill="currentColor"
     viewBox="0 0 24 24"
     {...props}

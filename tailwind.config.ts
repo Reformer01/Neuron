@@ -11,9 +11,8 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        body: ['Inter', 'sans-serif'],
-        headline: ['Inter', 'sans-serif'],
-        code: ['JetBrains Mono', 'monospace'],
+        display: ['Inter', 'sans-serif'],
+        mono: ['JetBrains Mono', 'monospace'],
       },
       colors: {
         border: 'hsl(var(--border))',
@@ -50,6 +49,12 @@ export default {
           foreground: 'hsl(var(--card-foreground))',
         },
         surface: '#0B101B',
+        'code-keyword': '#d73a49',
+        'code-string': '#032f62',
+        'code-function': '#6f42c1',
+        'code-variable': '#24292e',
+        'code-property': '#005cc5',
+        'code-comment': '#6a737d',
       },
       borderRadius: {
         lg: 'var(--radius)',
@@ -57,8 +62,8 @@ export default {
         sm: 'calc(var(--radius) - 4px)',
       },
       backgroundImage: {
-        'noise': "url('data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noiseFilter%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.65%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noiseFilter)%22 opacity=%220.05%22/%3E%3C/svg%3E')",
-        'hero-glow': "radial-gradient(circle at 50% 0%, hsl(var(--primary) / 0.15) 0%, hsl(var(--background) / 0) 70%)",
+        'noise': "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E\")",
+        'hero-glow': "radial-gradient(circle at 50% 0%, hsl(var(--primary) / 0.1) 0%, transparent 70%)",
       },
       keyframes: {
         'accordion-down': {

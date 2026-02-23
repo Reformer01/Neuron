@@ -30,17 +30,17 @@ export function Architecture() {
         System Architecture
       </h2>
       <div className="grid grid-cols-2 md:grid-cols-4 gap-8 relative">
-        <div className="hidden md:block absolute top-12 left-0 w-full h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent"></div>
+        <div className="hidden md:block absolute top-12 left-0 w-full h-px bg-gradient-to-r from-transparent via-blue-200 to-transparent"></div>
         
         {steps.map((step, index) => (
           <div
             key={index}
             className="flex flex-col items-center relative z-10"
           >
-            <div className="w-24 h-24 flex items-center justify-center mb-6">
-              <step.icon className="text-6xl text-slate-300 hover:text-primary transition-colors" />
+            <div className="w-24 h-24 rounded-2xl bg-white border border-slate-200 flex items-center justify-center mb-6 shadow-lg group hover:border-primary/50 transition-colors">
+              <step.icon className="w-10 h-10 text-slate-400 group-hover:text-primary transition-colors" />
             </div>
-            <h3 className="text-lg font-bold text-white mb-2">{step.title}</h3>
+            <h3 className="text-lg font-bold text-slate-900 mb-2">{step.title}</h3>
             <p className="text-sm text-slate-500">{step.description}</p>
           </div>
         ))}
