@@ -141,7 +141,7 @@ export default function PricingPage() {
                                 <span className="text-slate-300 font-mono text-sm font-semibold">Custom Neural Indexing</span>
                             </div>
                             <div className="ref-cell p-4 border-b border-slate-800 flex justify-center items-center relative hover:bg-slate-800/30 transition-colors">
-                                <X className="text-slate-600 text-xl" />
+                                <X className="text-slate-600" />
                                 <span className="ref-code absolute top-1 right-1 text-[10px] font-mono text-slate-700 opacity-0 transition-opacity">REF:0X1</span>
                             </div>
                             <div className="ref-cell p-4 border-b border-slate-800 bg-primary/5 flex justify-center items-center relative hover:bg-primary/10 transition-colors">
@@ -171,16 +171,16 @@ export default function PricingPage() {
                                 <span className="text-slate-300 font-mono text-sm font-semibold">Compliance</span>
                             </div>
                             <div className="ref-cell p-4 border-b border-slate-800 flex justify-center items-center relative hover:bg-slate-800/30 transition-colors">
-                                <X className="text-slate-600 text-xl" />
+                                <X className="text-slate-600" />
                                 <span className="ref-code absolute top-1 right-1 text-[10px] font-mono text-slate-700 opacity-0 transition-opacity">REF:C00</span>
                             </div>
                             <div className="ref-cell p-4 border-b border-slate-800 bg-primary/5 flex justify-center items-center relative hover:bg-primary/10 transition-colors">
-                                <Check className="text-green-500 text-xl" />
+                                <Check className="text-green-500" />
                                 <span className="ml-2 text-slate-300 font-mono text-sm">SOC2 Type I</span>
                                 <span className="ref-code absolute top-1 right-1 text-[10px] font-mono text-primary/30 opacity-0 transition-opacity">REF:C01</span>
                             </div>
                             <div className="ref-cell p-4 border-b border-slate-800 flex justify-center items-center relative hover:bg-slate-800/30 transition-colors">
-                                <ShieldCheck className="text-green-400 text-xl" />
+                                <ShieldCheck className="text-green-400" />
                                 <span className="ml-2 text-white font-mono text-sm font-bold">SOC2 II + HIPAA</span>
                                 <span className="ref-code absolute top-1 right-1 text-[10px] font-mono text-slate-700 opacity-0 transition-opacity">REF:C02</span>
                             </div>
@@ -188,15 +188,15 @@ export default function PricingPage() {
                                 <span className="text-slate-300 font-mono text-sm font-semibold">API Access</span>
                             </div>
                             <div className="ref-cell p-4 flex justify-center items-center relative hover:bg-slate-800/30 transition-colors">
-                                <Check className="text-green-500 text-xl" />
+                                <Check className="text-green-500" />
                                 <span className="ref-code absolute top-1 right-1 text-[10px] font-mono text-slate-700 opacity-0 transition-opacity">REF:A01</span>
                             </div>
                             <div className="ref-cell p-4 bg-primary/5 flex justify-center items-center relative hover:bg-primary/10 transition-colors">
-                                <Check className="text-green-500 text-xl" />
+                                <Check className="text-green-500" />
                                 <span className="ref-code absolute top-1 right-1 text-[10px] font-mono text-primary/30 opacity-0 transition-opacity">REF:A02</span>
                             </div>
                             <div className="ref-cell p-4 flex justify-center items-center relative hover:bg-slate-800/30 transition-colors">
-                                <Check className="text-green-500 text-xl" />
+                                <Check className="text-green-500" />
                                 <span className="ml-2 text-white font-mono text-sm">White Glove</span>
                                 <span className="ref-code absolute top-1 right-1 text-[10px] font-mono text-slate-700 opacity-0 transition-opacity">REF:A03</span>
                             </div>
@@ -209,7 +209,7 @@ export default function PricingPage() {
                     <div className="grid md:grid-cols-2 gap-6">
                         <div className="bg-slate-900/40 p-6 rounded border border-slate-800 hover:border-slate-600 transition-colors cursor-help">
                             <div className="flex items-start gap-3">
-                                <HelpCircle className="text-primary text-xl mt-0.5" />
+                                <HelpCircle className="text-primary mt-0.5" />
                                 <div>
                                     <h5 className="text-white font-semibold mb-2">How are tokens calculated?</h5>
                                     <p className="text-slate-400 text-sm leading-relaxed">We use the standard GPT-4 tokenizer. Input and output tokens are weighted equally in the Free tier, with discount scaling for Enterprise.</p>
@@ -218,7 +218,7 @@ export default function PricingPage() {
                         </div>
                         <div className="bg-slate-900/40 p-6 rounded border border-slate-800 hover:border-slate-600 transition-colors cursor-help">
                             <div className="flex items-start gap-3">
-                                <Shield className="text-primary text-xl mt-0.5" />
+                                <Shield className="text-primary mt-0.5" />
                                 <div>
                                     <h5 className="text-white font-semibold mb-2">Where is my data stored?</h5>
                                     <p className="text-slate-400 text-sm leading-relaxed">Data is encrypted at rest in US-East (N. Virginia) by default. Enterprise customers can choose specific regions for data residency compliance.</p>
