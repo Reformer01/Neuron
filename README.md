@@ -8,19 +8,19 @@ This is a Next.js project bootstrapped with `create-next-app`, designed to showc
 - **Theme Toggling**: Seamlessly switch between a beautiful light and dark mode.
 - **Responsive Design**: Fully responsive layout that looks great on all devices, from mobile to desktop.
 - **Component-Based Architecture**: Powered by React and ShadCN for reusable and maintainable UI components.
-- **AI-Powered**: Integrates [Genkit](https://firebase.google.com/docs/genkit) for generative AI capabilities.
+- **AI-Powered**: Integrates Genkit for generative AI capabilities.
 - **Developer-Focused**: Includes a sample documentation and pricing page, perfect as a starting point for a real product.
 
 ## 🛠️ Tech Stack
 
-- [Next.js](https://nextjs.org/) – React framework for production.
-- [React](https://reactjs.org/) – A JavaScript library for building user interfaces.
-- [Tailwind CSS](https://tailwindcss.com/) – A utility-first CSS framework for rapid UI development.
-- [ShadCN/UI](https://ui.shadcn.com/) – Re-usable components built using Radix UI and Tailwind CSS.
-- [Genkit](https://firebase.google.com/docs/genkit) – A framework for building AI-powered applications.
-- [TypeScript](https://www.typescriptlang.org/) – A typed superset of JavaScript that compiles to plain JavaScript.
-- [Lucide React](https://lucide.dev/) – A simple and beautiful icon library.
-- [Next-Themes](https://github.com/pacocoursey/next-themes) - For light and dark mode toggling.
+- Next.js
+- React
+- Tailwind CSS
+- ShadCN/UI
+- Genkit
+- TypeScript
+- Lucide React
+- Next-Themes
 
 ## 🚀 Getting Started
 
@@ -28,8 +28,8 @@ To get a local copy up and running, follow these simple steps.
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/en/) (v20 or newer recommended)
-- [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/)
+- Node.js (v20 or newer recommended)
+- npm or yarn
 
 ### Installation
 
