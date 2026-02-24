@@ -24,9 +24,7 @@ export function TechnicalIntelligence() {
           <div className="absolute inset-0 bg-gradient-to-br from-blue-50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity dark:from-primary/10"></div>
           <div className="relative z-10 h-full flex flex-col justify-between">
             <div>
-              <div className="w-10 h-10 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center mb-4 text-primary shadow-sm border dark:border-slate-800">
-                <Network className="w-6 h-6" />
-              </div>
+              <Network className="w-6 h-6 mb-4 text-primary" />
               <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-2">
                 Deep Context Awareness
               </h3>
@@ -85,9 +83,7 @@ export function TechnicalIntelligence() {
         <div className="bg-white dark:bg-card rounded-xl p-6 relative overflow-hidden group border shadow-2xl shadow-blue-500/5 dark:shadow-primary/10 transition-all hover:shadow-blue-500/10">
           <div className="absolute -right-10 -top-10 w-40 h-40 bg-blue-50 dark:bg-primary/10 rounded-full blur-[50px]"></div>
           <div className="relative z-10 h-full flex flex-col">
-            <div className="w-10 h-10 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center mb-4 text-primary shadow-sm border dark:border-slate-800">
-                <Shield className="w-6 h-6" />
-            </div>
+            <Shield className="w-6 h-6 mb-4 text-primary" />
             <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-2">
               Proactive Defense
             </h3>
@@ -109,9 +105,7 @@ export function TechnicalIntelligence() {
         {/* Card 3: Instant Refactors */}
         <div className="bg-white dark:bg-card rounded-xl p-6 relative overflow-hidden group border shadow-2xl shadow-blue-500/5 dark:shadow-primary/10 transition-all hover:shadow-blue-500/10">
           <div className="relative z-10 h-full flex flex-col">
-            <div className="w-10 h-10 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center mb-4 text-primary shadow-sm border dark:border-slate-800">
-                <Wand2 className="w-6 h-6" />
-            </div>
+            <Wand2 className="w-6 h-6 mb-4 text-primary" />
             <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-2">
               Instant Refactors
             </h3>
