@@ -1,5 +1,6 @@
 import { BrainCircuit, Check, Github, HelpCircle, Shield, ShieldCheck, Twitter, X } from 'lucide-react';
 import type { Metadata } from 'next';
+import Link from 'next/link';
 
 export const metadata: Metadata = {
     title: "Neuron Pricing Comparison",
@@ -14,12 +15,12 @@ export default function PricingPage() {
 
             <header className="relative z-10 w-full border-b border-slate-800 bg-background/80 backdrop-blur-md sticky top-0">
                 <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
-                    <div className="flex items-center gap-3 text-white">
+                    <Link href="/" className="flex items-center gap-3 text-white">
                         <div className="size-6 text-primary">
                             <BrainCircuit className="text-2xl" />
                         </div>
                         <h2 className="text-xl font-extrabold tracking-tight">NEURON<span className="text-primary">.AI</span></h2>
-                    </div>
+                    </Link>
                     <nav className="hidden md:flex items-center gap-8">
                         <a className="text-sm font-medium text-slate-400 hover:text-white transition-colors" href="/">Platform</a>
                         <a className="text-sm font-medium text-slate-400 hover:text-white transition-colors" href="#">Intelligence</a>

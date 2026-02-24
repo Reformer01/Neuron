@@ -1,4 +1,3 @@
-
 import {
     Book,
     BrainCircuit,
@@ -23,6 +22,7 @@ import {
 } from 'lucide-react';
 import Image from 'next/image';
 import type { Metadata } from 'next';
+import Link from 'next/link';
 
 export const metadata: Metadata = {
     title: 'Neuron Developer Docs',
@@ -35,10 +35,10 @@ export default function DocsPage() {
             <div className="flex h-screen overflow-hidden">
                 {/* Left Sidebar */}
                 <aside className="w-72 glass flex-col z-20 hidden md:flex">
-                    <div className="p-6 flex items-center gap-3">
+                    <Link href="/" className="p-6 flex items-center gap-3">
                         <BrainCircuit className="h-8 w-8 text-primary" />
                         <span className="text-xl font-bold tracking-tight text-white uppercase">Neuron</span>
-                    </div>
+                    </Link>
                     <div className="px-4 mb-6">
                         <div className="relative group">
                             <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-500 w-4 h-4" />
@@ -299,4 +299,3 @@ export default function DocsPage() {
         </div>
     );
 }
-
