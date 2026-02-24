@@ -37,7 +37,7 @@ export default function DocsPage() {
                 <aside className="w-72 glass flex-col z-20 hidden md:flex">
                     <Link href="/" className="p-6 flex items-center gap-3">
                         <BrainCircuit className="h-8 w-8 text-primary" />
-                        <span className="text-xl font-bold tracking-tight text-white uppercase">Neuron</span>
+                        <span className="text-xl font-bold tracking-tight text-white uppercase">NEURON<span className="text-primary">.AI</span></span>
                     </Link>
                     <div className="px-4 mb-6">
                         <div className="relative group">

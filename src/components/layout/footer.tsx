@@ -11,11 +11,11 @@ export function Footer() {
           <div className="col-span-2 md:col-span-1">
             <div className="flex items-center gap-2 mb-6">
               <BrainCircuit className="text-primary" />
-              <span className="font-bold text-lg text-slate-900 dark:text-white">Neuron</span>
+              <span className="font-bold text-lg text-slate-900 dark:text-white">NEURON<span className="text-primary">.AI</span></span>
             </div>
             <p className="text-sm text-slate-500 dark:text-slate-400">
               San Francisco, CA
-              <br />© {new Date().getFullYear()} Neuron Inc.
+              <br />© {new Date().getFullYear()} NEURON.AI Inc.
             </p>
           </div>
           <div className="flex flex-col gap-4">

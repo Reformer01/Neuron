@@ -233,9 +233,9 @@ export default function PricingPage() {
                     <div className="flex flex-col gap-2">
                         <div className="flex items-center gap-2 text-muted-foreground">
                             <BrainCircuit className="text-lg" />
-                            <span className="font-bold tracking-tight text-foreground">Neuron Inc.</span>
+                            <span className="font-bold tracking-tight text-foreground">NEURON<span className="text-primary">.AI</span></span>
                         </div>
-                        <p className="text-xs text-slate-500 dark:text-slate-600 font-mono">© {new Date().getFullYear()} Neuron AI. All systems nominal.</p>
+                        <p className="text-xs text-slate-500 dark:text-slate-600 font-mono">© {new Date().getFullYear()} NEURON.AI. All systems nominal.</p>
                     </div>
                     <div className="flex gap-6">
                         <a className="text-muted-foreground hover:text-foreground transition-colors" href="#">
