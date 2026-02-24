@@ -2,16 +2,16 @@
 
 This is a Next.js project bootstrapped with `create-next-app`, designed to showcase a modern, AI-powered web application. It features a landing page, pricing page, and documentation, all built with a focus on great design and developer experience.
 
-## ✨ Features
+## Features
 
-- **Modern Tech Stack**: Built with the latest web technologies for a high-performance, scalable application.
-- **Theme Toggling**: Seamlessly switch between a beautiful light and dark mode.
-- **Responsive Design**: Fully responsive layout that looks great on all devices, from mobile to desktop.
-- **Component-Based Architecture**: Powered by React and ShadCN for reusable and maintainable UI components.
-- **AI-Powered**: Integrates Genkit for generative AI capabilities.
-- **Developer-Focused**: Includes a sample documentation and pricing page, perfect as a starting point for a real product.
+- Modern Tech Stack
+- Light and Dark Mode Theme Toggling
+- Responsive Design
+- Component-Based Architecture with React and ShadCN
+- AI-Powered by Genkit
+- Sample Documentation and Pricing Pages
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Next.js
 - React
@@ -22,7 +22,7 @@ This is a Next.js project bootstrapped with `create-next-app`, designed to showc
 - Lucide React
 - Next-Themes
 
-## 🚀 Getting Started
+## Getting Started
 
 To get a local copy up and running, follow these simple steps.
 
@@ -56,7 +56,7 @@ npm run dev
 
 Open [http://localhost:9002](http://localhost:9002) with your browser to see the result.
 
-## 📂 Project Structure
+## Project Structure
 
 The project follows a standard Next.js App Router structure:
 
@@ -80,7 +80,7 @@ The project follows a standard Next.js App Router structure:
 └── next.config.ts          # Next.js configuration
 ```
 
-## 📜 Available Scripts
+## Available Scripts
 
 In the project directory, you can run:
 
@@ -90,10 +90,10 @@ In the project directory, you can run:
 - `npm run lint`: Lints the project files using Next.js' built-in ESLint configuration.
 - `npm run typecheck`: Runs TypeScript to check for type errors.
 
-## 🤝 Contributing
+## Contributing
 
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/your-repo/issues).
+Contributions, issues, and feature requests are welcome.
 
-## 📄 License
+## License
 
-This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.
+This project is licensed under the MIT License.
